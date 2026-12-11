@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 384" role="img" aria-labelledby="title">
+<title id="title">Payroll and employee management — conceptual illustration</title>
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#3b5240" opacity=".14"/></pattern>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#e5eadc"/><path d="m-2 2 4-4m-2 9 7-7m-2 9 4-4" stroke="#3b5240" stroke-width="1" opacity=".45"/></pattern>
+</defs>
+<rect width="720" height="384" fill="#e5eadc"/><rect width="720" height="384" fill="url(#dots)"/>
+<g fill="none" stroke="#3b5240" stroke-width="1" opacity=".35"><path d="M24 40V24h16m640 0h16v16M24 344v16h16m640 0h16v-16"/><circle cx="360" cy="192" r="136" stroke-dasharray="2 9"/></g>
+<g fill="none" stroke="#3b5240" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(-8 360 192)"><path d="M233 82h229v233H233z" fill="#a3b896"/><path d="M248 69h230v235H248z" fill="#e5eadc"/><path d="M263 55h172l57 57v180H263z" fill="#e5eadc"/><path d="M435 55v57h57" fill="url(#hatch)"/><path d="M286 88h77m-77 11h44m-44 34h177m-177 28h177m-177 29h177m-177 29h177m-177 28h177m-63-115v115"/><path d="M292 151h44m-44 29h61m-61 29h33m71 56h65" stroke-width="5"/><circle cx="478" cy="248" r="46" fill="#a3b896"/><circle cx="478" cy="248" r="37"/><path d="m460 248 12 12 25-27" stroke-width="5"/></g>
+</g>
+<g font-family="Consolas,monospace" font-size="12" font-weight="600" letter-spacing="1.7" fill="#3b5240"><text x="44" y="50">JGHT</text><text x="676" y="345" text-anchor="end">CONCEPT VISUAL</text></g>
+</svg>

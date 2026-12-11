@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 384" role="img" aria-labelledby="title">
+<title id="title">Retail point of sale — conceptual illustration</title>
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#614c39" opacity=".14"/></pattern>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#ece3d5"/><path d="m-2 2 4-4m-2 9 7-7m-2 9 4-4" stroke="#614c39" stroke-width="1" opacity=".45"/></pattern>
+</defs>
+<rect width="720" height="384" fill="#ece3d5"/><rect width="720" height="384" fill="url(#dots)"/>
+<g fill="none" stroke="#614c39" stroke-width="1" opacity=".35"><path d="M24 40V24h16m640 0h16v16M24 344v16h16m640 0h16v-16"/><circle cx="360" cy="192" r="136" stroke-dasharray="2 9"/></g>
+<g fill="none" stroke="#614c39" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(350 169)"><path d="m-109-70 185 0 22 123h-189z" fill="#c5a68b"/><path d="m-96-57 158 0 18 94H-80z" fill="#ece3d5"/><path d="M-74-38h69m-67 14h39m-35 15h49"/><path d="m6-39 46 0 7 52H15z" fill="url(#hatch)"/><path d="m-32 53 6 22h65l-4-22M-46 74h101l8 10H-55z" fill="#614c39"/><path d="M-119 92h249v37h-249z" fill="#c5a68b"/><path d="M-91 108h167"/><circle cx="105" cy="111" r="4"/><path d="m100 7 54-13 18 85-9-3-7 7-9-3-7 7-9-3-8 7z" fill="#ece3d5"/><path d="m110 17 31-8m-28 20 27-6m-25 17 31-7" /></g>
+</g>
+<g font-family="Consolas,monospace" font-size="12" font-weight="600" letter-spacing="1.7" fill="#614c39"><text x="44" y="50">JGHT</text><text x="676" y="345" text-anchor="end">CONCEPT VISUAL</text></g>
+</svg>

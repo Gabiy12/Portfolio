@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 384" role="img" aria-labelledby="title">
+<title id="title">Pickleball court and paddle — conceptual illustration</title>
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#3a523f" opacity=".14"/></pattern>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#e9ebca"/><path d="m-2 2 4-4m-2 9 7-7m-2 9 4-4" stroke="#3a523f" stroke-width="1" opacity=".45"/></pattern>
+</defs>
+<rect width="720" height="384" fill="#e9ebca"/><rect width="720" height="384" fill="url(#dots)"/>
+<g fill="none" stroke="#3a523f" stroke-width="1" opacity=".35"><path d="M24 40V24h16m640 0h16v16M24 344v16h16m640 0h16v-16"/><circle cx="360" cy="192" r="136" stroke-dasharray="2 9"/></g>
+<g fill="none" stroke="#3a523f" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(357 198) rotate(-13)"><path d="M-165-80h322V90h-322z" fill="#a7b87a"/><path d="M-148-64h287V73h-287zm88 0V73m105-137V73m-193-69h88m105 0h94m-140-89v179"/><path d="M-5-86h11V96H-5z" fill="url(#hatch)"/></g><g transform="translate(437 200) rotate(36)"><path d="M-29-67q30-15 60 0 15 10 15 38 0 28-36 57v52H-6V28q-36-27-37-55-2-28 14-40z" fill="#e9ebca"/><path d="M-24-57q24-12 48 0 14 9 13 31-3 25-36 46-32-22-35-46-2-22 10-31z" fill="url(#hatch)"/><path d="M-8 52h19v32H-8z" fill="#3a523f"/></g><circle cx="247" cy="258" r="22" fill="#e9ebca"/><g fill="#3a523f"><circle cx="240" cy="250" r="3"/><circle cx="254" cy="256" r="3"/><circle cx="241" cy="267" r="3"/></g>
+</g>
+<g font-family="Consolas,monospace" font-size="12" font-weight="600" letter-spacing="1.7" fill="#3a523f"><text x="44" y="50">JGHT</text><text x="676" y="345" text-anchor="end">CONCEPT VISUAL</text></g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 384" role="img" aria-labelledby="title">
+<title id="title">Rental exchange — conceptual illustration</title>
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#51415a" opacity=".14"/></pattern>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#e7e1ec"/><path d="m-2 2 4-4m-2 9 7-7m-2 9 4-4" stroke="#51415a" stroke-width="1" opacity=".45"/></pattern>
+</defs>
+<rect width="720" height="384" fill="#e7e1ec"/><rect width="720" height="384" fill="url(#dots)"/>
+<g fill="none" stroke="#51415a" stroke-width="1" opacity=".35"><path d="M24 40V24h16m640 0h16v16M24 344v16h16m640 0h16v-16"/><circle cx="360" cy="192" r="136" stroke-dasharray="2 9"/></g>
+<g fill="none" stroke="#51415a" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(355 196)"><g transform="translate(-51 -12) rotate(-30)"><rect x="-105" y="-41" width="177" height="82" rx="41" fill="#b9a1c3"/><rect x="-83" y="-19" width="133" height="38" rx="19" fill="#e7e1ec"/></g><g transform="translate(60 9) rotate(-30)"><rect x="-76" y="-43" width="177" height="86" rx="43" fill="#e7e1ec"/><rect x="-52" y="-19" width="129" height="38" rx="19" fill="url(#hatch)"/></g><path d="m-41 21 54-33" stroke="#b9a1c3" stroke-width="15"/><path d="M-112-70q71-64 158-35m-10-13 15 16-22 3m88 64Q58 96-34 79m9 13-17-16 23-4"/></g>
+</g>
+<g font-family="Consolas,monospace" font-size="12" font-weight="600" letter-spacing="1.7" fill="#51415a"><text x="44" y="50">JGHT</text><text x="676" y="345" text-anchor="end">CONCEPT VISUAL</text></g>
+</svg>
