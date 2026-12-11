@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 384" role="img" aria-labelledby="title">
+<title id="title">Account and transaction interfaces — conceptual illustration</title>
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#3f526c" opacity=".14"/></pattern>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#e0e7ef"/><path d="m-2 2 4-4m-2 9 7-7m-2 9 4-4" stroke="#3f526c" stroke-width="1" opacity=".45"/></pattern>
+</defs>
+<rect width="720" height="384" fill="#e0e7ef"/><rect width="720" height="384" fill="url(#dots)"/>
+<g fill="none" stroke="#3f526c" stroke-width="1" opacity=".35"><path d="M24 40V24h16m640 0h16v16M24 344v16h16m640 0h16v-16"/><circle cx="360" cy="192" r="136" stroke-dasharray="2 9"/></g>
+<g fill="none" stroke="#3f526c" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(351 189)"><g transform="rotate(-9)"><rect x="-128" y="-70" width="209" height="131" rx="10" fill="#a2b3cd"/><path d="M-125-40H79v23h-204z" fill="#3f526c"/></g><g transform="rotate(7)"><rect x="-72" y="-26" width="198" height="121" rx="10" fill="#e0e7ef"/><rect x="-54" y="-6" width="39" height="30" rx="5" fill="#a2b3cd"/><path d="M-54 6h12m16 0h12m-27-12v30m15-30v30m-28 31h58m-58 12h36"/><circle cx="93" cy="62" r="17" fill="#a2b3cd"/><circle cx="73" cy="62" r="17" fill="url(#hatch)"/></g><path d="M119-62h33m-15-15v31" stroke-width="4"/></g>
+</g>
+<g font-family="Consolas,monospace" font-size="12" font-weight="600" letter-spacing="1.7" fill="#3f526c"><text x="44" y="50">JGHT</text><text x="676" y="345" text-anchor="end">CONCEPT VISUAL</text></g>
+</svg>

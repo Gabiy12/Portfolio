@@ -1,0 +1,17 @@
+export const techIcons: Record<string, string> = {
+  HTML5: "/technology/html-5.svg",
+  CSS3: "/technology/css-3.svg",
+  JavaScript: "/technology/javascript.svg",
+  "Tailwind CSS": "/technology/tailwindcss-icon.svg",
+  Flutter: "/technology/flutter.svg",
+  Dart: "/technology/dart.svg",
+  Android: "/technology/android-icon.svg",
+  Firebase: "/technology/firebase-icon.svg",
+  Firestore: "/technology/file-type-firestore.svg",
+  SQLite: "/technology/sqlite.svg",
+  "Visual Studio Code": "/technology/visual-studio-code.svg",
+  "Android Studio": "/technology/androidstudio.svg",
+  Git: "/technology/git-icon.svg",
+  GitHub: "/technology/github-icon.svg",
+  ESP32: "/technology/espressif.svg",
+};

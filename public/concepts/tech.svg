@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 384" role="img" aria-labelledby="title">
+<title id="title">Digital infrastructure — conceptual illustration</title>
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#21465b" opacity=".14"/></pattern>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#d8e7ee"/><path d="m-2 2 4-4m-2 9 7-7m-2 9 4-4" stroke="#21465b" stroke-width="1" opacity=".45"/></pattern>
+</defs>
+<rect width="720" height="384" fill="#d8e7ee"/><rect width="720" height="384" fill="url(#dots)"/>
+<g fill="none" stroke="#21465b" stroke-width="1" opacity=".35"><path d="M24 40V24h16m640 0h16v16M24 344v16h16m640 0h16v-16"/><circle cx="360" cy="192" r="136" stroke-dasharray="2 9"/></g>
+<g fill="none" stroke="#21465b" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(357 195)"><path d="m-146 43 141-75 150 75-144 76z" fill="#6b9cb5"/><path d="m-146 22 141-75 150 75-144 76z" fill="#d8e7ee"/><path d="m-146 0 141-75 150 75L1 76z" fill="#21465b"/><path d="m-130-22 125-65 133 65L1 44z" fill="#d8e7ee"/><path d="m-100-22 95-50 100 50L0 27z" fill="url(#hatch)"/><path d="M-60-22-8-49m-34 37 51-27m-33 37 51-27m-34 36 52-27"/><path d="m-145 22-41 23v28m330-51 40 22v28"/><circle cx="-186" cy="78" r="6"/><circle cx="184" cy="77" r="6"/></g>
+</g>
+<g font-family="Consolas,monospace" font-size="12" font-weight="600" letter-spacing="1.7" fill="#21465b"><text x="44" y="50">JGHT</text><text x="676" y="345" text-anchor="end">CONCEPT VISUAL</text></g>
+</svg>

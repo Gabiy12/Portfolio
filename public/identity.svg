@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 600" role="img" aria-labelledby="title desc">
+<title id="title">JGHT identity study</title><desc id="desc">John Gabriel H. Toyco's geometric white monogram on a midnight blue drafting sheet.</desc>
+<defs>
+<pattern id="minor" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#486079" stroke-width=".65" opacity=".49"/></pattern>
+<pattern id="major" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="120" height="120" fill="url(#minor)"/><path d="M120 0H0V120" fill="none" stroke="#526b81" opacity=".38"/></pattern>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><path d="m-2 2 4-4m-2 9 7-7m-2 9 4-4" stroke="#8397ad" stroke-width="1" opacity=".45"/></pattern>
+<g id="reg" fill="none" stroke="#a0bbc9" stroke-width="1"><circle r="6"/><path d="M-12 0H12M0-12V12"/></g>
+</defs>
+<rect width="640" height="600" fill="#192f46"/><rect width="640" height="600" fill="url(#major)"/>
+<g fill="none" stroke="#8296a7" opacity=".46"><path d="M38 48H602V552H38z" stroke-width=".8"/><circle cx="320" cy="300" r="206" stroke-dasharray="2 8"/><circle cx="320" cy="300" r="230" stroke-width=".7"/><path d="m62 520 516-440M141 115v378m354-378v378M89 284h464M89 314h464" stroke-width=".7"/></g>
+<path d="M504 159h23v289h-23z" fill="url(#hatch)"/>
+<g transform="translate(144 129)" fill="#eef2ef">
+<path d="M13 3h142v99c0 44-26 72-75 72-42 0-69-23-72-60h44c2 14 13 23 29 23 20 0 31-12 31-34V39H13z"/>
+<path d="M344 50l-38 14c-6-18-18-27-37-27-29 0-49 20-49 51s20 51 51 51c18 0 31-5 38-12v-15h-45V79h86v66c-22 20-46 30-80 30-57 0-94-36-94-87 0-53 38-88 93-88 36 0 62 16 75 50z"/>
+<path d="M9 192h44v62h68v-62h44v166h-44v-65H53v65H9z"/>
+<path d="M182 192h168v39h-62v127h-44V231h-62z"/>
+</g>
+<g fill="#84b8eb"><path d="M461 465h33v22h-33z"/><circle cx="60" cy="70" r="3"/></g>
+<g fill="#cad8e1" font-family="Consolas,monospace" font-size="12" letter-spacing="2"><text x="76" y="75">JGHT / IDENTITY</text><text x="579" y="75" text-anchor="end">2YCHO TECH</text><text x="58" y="535">BANTAYAN ISLAND</text><text x="581" y="535" text-anchor="end">CEBU, PH</text></g>
+<use href="#reg" x="38" y="48"/><use href="#reg" x="602" y="48"/><use href="#reg" x="38" y="552"/><use href="#reg" x="602" y="552"/>
+</svg>

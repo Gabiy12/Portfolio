@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 384" role="img" aria-labelledby="title">
+<title id="title">Connected waste management — conceptual illustration</title>
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#385548" opacity=".14"/></pattern>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#dce9df"/><path d="m-2 2 4-4m-2 9 7-7m-2 9 4-4" stroke="#385548" stroke-width="1" opacity=".45"/></pattern>
+</defs>
+<rect width="720" height="384" fill="#dce9df"/><rect width="720" height="384" fill="url(#dots)"/>
+<g fill="none" stroke="#385548" stroke-width="1" opacity=".35"><path d="M24 40V24h16m640 0h16v16M24 344v16h16m640 0h16v-16"/><circle cx="360" cy="192" r="136" stroke-dasharray="2 9"/></g>
+<g fill="none" stroke="#385548" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(350 189)"><path d="M-63-56h127L49 96H-46z" fill="#9dbba6"/><path d="M-77-70h154v19H-77zm39-17h75l7 17h-98z" fill="#dce9df"/><path d="M-28-27h63v40h-63z" fill="#dce9df"/><path d="M-18-14h24m-23 10h15m-22 35 4 39m25-39v39m25-39-4 39"/><circle cx="-38" cy="101" r="8" fill="#385548"/><circle cx="42" cy="101" r="8" fill="#385548"/><path d="M101-73q21 0 21 21m-21-38q38 0 38 38m-38-56q56 0 56 56"/><circle cx="101" cy="-52" r="4" fill="#385548"/><path d="M-106 39h-41v50h-29m60-49h11v-12h-11z"/></g>
+</g>
+<g font-family="Consolas,monospace" font-size="12" font-weight="600" letter-spacing="1.7" fill="#385548"><text x="44" y="50">JGHT</text><text x="676" y="345" text-anchor="end">CONCEPT VISUAL</text></g>
+</svg>

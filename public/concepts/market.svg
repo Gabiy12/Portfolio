@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 384" role="img" aria-labelledby="title">
+<title id="title">Island market stall — conceptual illustration</title>
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#694937" opacity=".14"/></pattern>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#f0dece"/><path d="m-2 2 4-4m-2 9 7-7m-2 9 4-4" stroke="#694937" stroke-width="1" opacity=".45"/></pattern>
+</defs>
+<rect width="720" height="384" fill="#f0dece"/><rect width="720" height="384" fill="url(#dots)"/>
+<g fill="none" stroke="#694937" stroke-width="1" opacity=".35"><path d="M24 40V24h16m640 0h16v16M24 344v16h16m640 0h16v-16"/><circle cx="360" cy="192" r="136" stroke-dasharray="2 9"/></g>
+<g fill="none" stroke="#694937" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(359 205)"><path d="M-115-64h230v140h-230z" fill="#f0dece"/><path d="m-128-65 25-54h204l28 54v13q-12 22-28 2-18 18-32-1-17 20-32 0-18 20-34 0-16 20-32 0-15 19-32 0-16 18-32 0-16 18-35 0z" fill="#d4a27f"/><path d="m-81-119-15 54m48-54-10 54m44-54-3 54m46-54 6 54m31-54 14 54M-128-65h255"/><path d="M-126 24h252v67h-252z" fill="#d4a27f"/><path d="M-114 34h228v47h-228z" fill="url(#hatch)"/><g fill="#f0dece"><circle cx="-80" cy="13" r="10"/><circle cx="-59" cy="13" r="10"/><circle cx="-69" cy="-4" r="10"/><circle cx="-37" cy="13" r="10"/><circle cx="-48" cy="-4" r="10"/><path d="m18 17 18-29q30-9 42 14 10 17-9 17z"/><path d="m15 16-12-8 1 19z"/></g><circle cx="65" cy="6" r="2"/></g>
+</g>
+<g font-family="Consolas,monospace" font-size="12" font-weight="600" letter-spacing="1.7" fill="#694937"><text x="44" y="50">JGHT</text><text x="676" y="345" text-anchor="end">CONCEPT VISUAL</text></g>
+</svg>
