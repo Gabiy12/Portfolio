@@ -67,6 +67,8 @@ The booking transaction reads the slot and booking, checks the time against UTC+
 
 ## Deployment guide
 
+The public [GitHub Pages portfolio](https://gabiy12.github.io/Portfolio/) uses a static export. Run `npm run build:pages` to build it. The command prints the output directory. Publish its contents, including `.nojekyll`, to the root of the `gh-pages` branch. The main branch contains the editable source. The Pages edition includes the project directory, case studies, certificates, résumé and theme controls. Its contact section links to the company website. Firebase administration, form submissions, scheduling and the server-side assistant require the Node deployment below.
+
 1. Choose a host that supports a persistent Next.js Node server or the native Next.js server runtime. The contact API, private dashboard and Firebase Admin SDK need server execution. [Next.js deployment](https://nextjs.org/docs/app/getting-started/deploying)
 2. Configure the Firebase services and rules above. Set the HTTPS production origin in `SITE_URL`. Set the production environment variables in the host settings before the build. Firebase web configuration is compiled into the client bundle. Server credentials belong in server-only variables.
 3. From the application root, install and build.

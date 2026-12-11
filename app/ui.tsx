@@ -1,4 +1,5 @@
 "use client";
+import { sitePath } from "@/lib/site-path";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import {
@@ -37,7 +38,7 @@ export function Header({ name }: { name: string }) {
     <header>
       <div className="wrap head">
         <Link className="brand" href="/">
-          <img className="brandLogo" src="/jght-logo.svg" alt="" width={57} height={38} />
+          <img className="brandLogo" src={sitePath("/jght-logo.svg")} alt="" width={57} height={38} />
           <span>
             {name}
             <small>Software Developer</small>
@@ -47,7 +48,7 @@ export function Header({ name }: { name: string }) {
           {nav.map((n) => (
             <a
               key={n}
-              href={"/#" + n.toLowerCase()}
+              href={sitePath("/#" + n.toLowerCase())}
               className={active === n.toLowerCase() ? "current" : ""}
               onClick={() => setOpen(false)}
             >
@@ -81,6 +82,9 @@ export function Header({ name }: { name: string }) {
   );
 }
 export function Assistant() {
+  return process.env.NEXT_PUBLIC_SITE_BASE_PATH ? null : <AssistantPanel />;
+}
+function AssistantPanel() {
   const [open, toggle] = useState(false),
     [log, setLog] = useState<{ q: string; a: string }[]>([]),
     [q, setQ] = useState(""),

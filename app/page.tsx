@@ -1,3 +1,4 @@
+import { sitePath } from "@/lib/site-path";
 import { content } from "@/lib/server";
 import { Header, Footer, Assistant } from "./ui";
 import { Reveal } from "./reveal";
@@ -110,7 +111,7 @@ export default async function Page() {
                 View My Projects <ArrowDown size={15} />
               </a>
             </div>
-            <a className="resume" href={resume} download>
+            <a className="resume" href={sitePath(resume)} download>
               <Download size={14} /> Download Résumé
             </a>
           </div>
@@ -118,7 +119,7 @@ export default async function Page() {
             <figure className="identity">
               <img
                 fetchPriority="high"
-                src={p.portrait || "/identity.svg"}
+                src={sitePath(p.portrait || "/identity.svg")}
                 alt={
                   p.portrait
                     ? p.name
@@ -151,7 +152,7 @@ export default async function Page() {
             <div className="sectors">
               {p.clients.length
                 ? p.clients.map((c) => (
-                    <img key={c.name} src={c.image} alt={c.name} />
+                    <img key={c.name} src={sitePath(c.image)} alt={c.name} />
                   ))
                 : sectors.map(([n, I]) => (
                     <span key={n}>
@@ -172,7 +173,7 @@ export default async function Page() {
               <article className="certificateFeature" key={c.title}>
                 {c.image && (
                   <img
-                    src={c.image}
+                    src={sitePath(c.image)}
                     loading="lazy"
                     alt={c.title + " certificate preview"}
                   />
@@ -181,7 +182,7 @@ export default async function Page() {
                   <h2>{c.title}</h2>
                   <p>{c.kind}</p>
                   {(c.pdf || c.image) && (
-                    <a className="button" href={c.pdf || c.image}>
+                    <a className="button" href={sitePath(c.pdf || c.image)}>
                       View certificate{c.pdf ? " (PDF)" : ""}
                     </a>
                   )}
@@ -223,18 +224,18 @@ export default async function Page() {
             <div>
               <img
                 loading="lazy"
-                src={p.portrait || "/identity.svg"}
+                src={sitePath(p.portrait || "/identity.svg")}
                 alt={p.portrait ? p.name : "JGHT identity artwork"}
               />
               <p>
                 <MapPin size={15} /> {p.location}
               </p>
-              <a className="inline" href={resume} download>
+              <a className="inline" href={sitePath(resume)} download>
                 <Download size={15} /> Download Résumé
               </a>
               {p.socials.map((s) => (
                 <p key={s.name}>
-                  <a href={s.url}>{s.name}</a>
+                  <a href={sitePath(s.url)}>{s.name}</a>
                 </p>
               ))}
             </div>
@@ -275,7 +276,7 @@ export default async function Page() {
                   {g.tools.map((t) => (
                     <span key={t}>
                       {techIcons[t] ? (
-                        <img width={18} height={18} src={techIcons[t]} alt="" />
+                        <img width={18} height={18} src={sitePath(techIcons[t])} alt="" />
                       ) : (
                         <Cpu size={17} />
                       )}{" "}

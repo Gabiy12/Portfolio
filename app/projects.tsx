@@ -1,4 +1,5 @@
 "use client";
+import { sitePath } from "@/lib/site-path";
 import { useState } from "react";
 import { ArrowUpRight, Search } from "lucide-react";
 import { type Project } from "@/lib/model";
@@ -31,7 +32,7 @@ export function Cover({ p }: { p: Project }) {
     return (
       <img
         className="cover"
-        src={preview}
+        src={sitePath(preview)}
         alt={p.title + " cover"}
         onError={() => setFailed(preview)}
       />
@@ -42,7 +43,7 @@ export function Cover({ p }: { p: Project }) {
       <figure className="projectPhoto">
         <img
           className="cover"
-          src={"/project-photos/" + p.slug + ".webp"}
+          src={sitePath("/project-photos/" + p.slug + ".webp")}
           alt={description}
           width={960}
           height={600}
@@ -54,7 +55,7 @@ export function Cover({ p }: { p: Project }) {
   return (
     <img
       className="cover"
-      src="/concepts/tech.svg"
+      src={sitePath("/concepts/tech.svg")}
       alt="Conceptual technology illustration"
     />
   );
@@ -92,7 +93,7 @@ export function Projects({
           {company.cover && (
             <img
               className="companyPreview"
-              src={company.cover}
+              src={sitePath(company.cover)}
               alt={company.title + " homepage"}
               width={1440}
               height={900}
@@ -103,7 +104,7 @@ export function Projects({
             <p className="eyebrow">My company</p>
             <h3>{company.title}</h3>
           </div>
-          <a className="button primary" href={companyUrl}>
+          <a className="button primary" href={sitePath(companyUrl)}>
             Visit {new URL(companyUrl).hostname}
             <ArrowUpRight size={16} />
           </a>
@@ -135,7 +136,7 @@ export function Projects({
       <div className="grid cards">
         {filtered.map((p) =>
           URL.canParse(p.website) ? (
-            <a className="card liveSite" href={p.website} key={p.slug}>
+            <a className="card liveSite" href={sitePath(p.website)} key={p.slug}>
               <Cover p={p} />
               <div>
                 <small>{p.industry}</small>
@@ -147,7 +148,7 @@ export function Projects({
               </div>
             </a>
           ) : (
-            <a className="card" href={"/projects/" + p.slug} key={p.slug}>
+            <a className="card" href={sitePath("/projects/" + p.slug)} key={p.slug}>
               <Cover p={p} />
               <div>
                 <small>{p.industry}</small>

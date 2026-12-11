@@ -1,3 +1,4 @@
+import { sitePath } from "@/lib/site-path";
 import Link from "next/link";
 import { content } from "@/lib/server";
 import { notFound } from "next/navigation";
@@ -61,25 +62,25 @@ export default async function Case({ params }: Props) {
           <>
             <h2>Screenshot gallery</h2>
             {p.gallery.map((s, i) => (
-              <a href={s} key={s}>
-                <img src={s} alt={p.title + " screenshot " + (i + 1)} />
+              <a href={sitePath(s)} key={s}>
+                <img src={sitePath(s)} alt={p.title + " screenshot " + (i + 1)} />
               </a>
             ))}
           </>
         )}
         {p.video && (
           <p>
-            <a href={p.video}>Watch video demonstration</a>
+            <a href={sitePath(p.video)}>Watch video demonstration</a>
           </p>
         )}
         {p.repository && (
           <p>
-            <a href={p.repository}>GitHub repository</a>
+            <a href={sitePath(p.repository)}>GitHub repository</a>
           </p>
         )}
         {p.website && (
           <p>
-            <a href={p.website}>Visit website</a>
+            <a href={sitePath(p.website)}>Visit website</a>
           </p>
         )}
         <Link className="button primary" href="/#proposal">
@@ -88,7 +89,7 @@ export default async function Case({ params }: Props) {
         <h2>Related projects</h2>
         <div className="filters">
           {related.map((r) => (
-            <a key={r.slug} href={"/projects/" + r.slug}>
+            <a key={r.slug} href={sitePath("/projects/" + r.slug)}>
               {r.title}
             </a>
           ))}
